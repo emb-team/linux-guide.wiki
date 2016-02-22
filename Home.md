@@ -10,7 +10,9 @@
 ## 下午 tsuibin
 
 * 基础操作，特别是权限管理、软件管理与常见的命令，包括ssh/scp
-* 性能统计与跟踪的常见命令：htop/top/iotop/iftop、vmstat/mpstat/iostat、sar等
+* 性能统计与跟踪的常见命令：
+ *   **[htop](/emb-team/linux-guide/htop)**
+ * /top/iotop/iftop、vmstat/mpstat/iostat、sar等
 
 # Day 2
 
