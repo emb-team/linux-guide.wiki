@@ -71,6 +71,6 @@
 
 ## 下午
 
-* 内核模块之Hello,World
-* 驱动模块之字符设备
-* 驱动模块之串口
+* **[内核模块之Hello,World](https://github.com/tsuibin/kernelTools/wiki/2.1-%E5%86%85%E6%A0%B8%E6%A8%A1%E5%9D%97%E4%B9%8BHello,World)**
+* **[驱动模块之字符设备](https://github.com/tsuibin/kernelTools/wiki/3.1-%E9%A9%B1%E5%8A%A8%E6%A8%A1%E5%9D%97%E4%B9%8B%E5%AD%97%E7%AC%A6%E8%AE%BE%E5%A4%87)**
+* **[驱动模块之串口](https://github.com/tsuibin/kernelTools/wiki/3.3-%E9%A9%B1%E5%8A%A8%E6%A8%A1%E5%9D%97%E4%B9%8B%E4%B8%B2%E5%8F%A3)**
