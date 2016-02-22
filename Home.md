@@ -7,16 +7,26 @@
 * LFS简介，主要是架构以及与XFS对比的变更(主要介绍dbus)
 * LFS测试工具与SP的简要说明
 
-## 下午 tsuibin
+## 下午
 
 * 基础操作，特别是权限管理、软件管理与常见的命令，包括ssh/scp
+*   **[ssh](/emb-team/linux-guide/1.3.1-ssh)**
+*   **[scp](/emb-team/linux-guide/1.3.2-scp)**
+
 * 性能统计与跟踪的常见命令：
- *   **[htop](/emb-team/linux-guide/htop)**
- * /top/iotop/iftop、vmstat/mpstat/iostat、sar等
+*   **[htop](/emb-team/linux-guide/1.4.1-htop)**
+*   **[top](/emb-team/linux-guide/1.4.2-top)**
+*   **[iotop](/emb-team/linux-guide/1.4.3-iotop)**
+*   **[iftop](/emb-team/linux-guide/1.4.4-iftop)**
+*   **[vmstat](/emb-team/linux-guide/1.4.5-vmstat)**
+*   **[mpstat](/emb-team/linux-guide/1.4.6-mpstat)**
+*   **[iostat](/emb-team/linux-guide/1.4.7-iostat)**
+*   **[sar](/emb-team/linux-guide/1.4.8-sar)**
+
 
 # Day 2
 
-## 上午 tsuibin
+## 上午 
 
 * 图形界面开发：X11/Wayland、Qt/Gtk/C#介绍
 * QtCreator安装使用、Makefile/vim的介绍 
@@ -26,7 +36,7 @@
 * 在QtCreator里调试程序
 * 在Qt里使用DBus、INI配置文件
 
-## 下午 tsuibin
+## 下午 
 
 * 在Qt里使用QtWebkit、QtWebEngine、webkitgtk或者CEF以渲染网页内容，并与C++后台通讯
 * 开发可重用的QML组件
@@ -36,13 +46,13 @@
 
 # Day 3
 
-## 上午 tsuibin
+## 上午
 
 * 驱动开发环境配置及说明
 * Linux内核的配置、编译与安装
 * 内核源代码的目录结构
 
-## 下午 tsuibin
+## 下午
 
 * 内核模块之Hello,World
 * 驱动模块之字符设备
