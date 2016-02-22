@@ -34,13 +34,16 @@
 
 ## 上午 
 
-* 图形界面开发：X11/Wayland、Qt/Gtk/C#介绍
-* QtCreator安装使用、Makefile/vim的介绍 
-* 常见的QML/QWidget组件
-* Qt的signal与slot的使用
-* 在QtCreator里编译与链接动态库
-* 在QtCreator里调试程序
-* 在Qt里使用DBus、INI配置文件
+* 图形界面开发：
+**X11/Wayland
+**Qt/Gtk/C#介绍
+* QtCreator安装使用
+** Makefile/vim的介绍 
+** 常见的QML/QWidget组件
+** Qt的signal与slot的使用
+** 在QtCreator里编译与链接动态库
+** 在QtCreator里调试程序
+** 在Qt里使用DBus、INI配置文件
 
 ## 下午 
 
