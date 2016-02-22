@@ -12,8 +12,8 @@
 * 基础操作，特别是权限管理、软件管理与常见的命令，包括：
 
 
-*   **[ssh](/emb-team/linux-guide/1.3.1-ssh)**
-*   **[scp](/emb-team/linux-guide/1.3.2-scp)**
+*   **[1.3.1 ssh](/emb-team/linux-guide/1.3.1-ssh)**
+*   **[1.3.2 scp](/emb-team/linux-guide/1.3.2-scp)**
 
 
 * 性能统计与跟踪的常见命令：
