@@ -65,9 +65,9 @@
 
 ## 上午
 
-* 驱动开发环境配置及说明
-* Linux内核的配置、编译与安装
-* 内核源代码的目录结构
+* **[驱动开发环境配置及说明](https://github.com/tsuibin/kernelTools/wiki/1.1-%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE%E5%8F%8A%E8%AF%B4%E6%98%8E)**
+* **[Linux内核的配置、编译与安装](https://github.com/tsuibin/kernelTools/wiki/1.2-Linux%E5%86%85%E6%A0%B8%E7%9A%84%E9%85%8D%E7%BD%AE%E3%80%81%E7%BC%96%E8%AF%91%E4%B8%8E%E5%AE%89%E8%A3%85)**
+* **[内核源代码的目录结构](https://github.com/tsuibin/kernelTools/wiki/1.3-%E5%86%85%E6%A0%B8%E6%BA%90%E4%BB%A3%E7%A0%81%E7%9A%84%E7%9B%AE%E5%BD%95%E7%BB%93%E6%9E%84)**
 
 ## 下午
 
