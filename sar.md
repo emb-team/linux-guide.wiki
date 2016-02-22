@@ -16,3 +16,21 @@ set pointintervalbox 2
 set ylabel "% CPU"
 plot 'sar.cpu.log' using 1:2 w linespoints ls 1 t "user", '' using 1:3 w linespoints ls 2 t "sys", '' using 1:4 w linespoints ls 3 t "iowait"
 ```
+
+
+```
+#!/bin/bash
+            
+sar -f $1 -u | \
+awk '{
+if($2 == "all" && $1 ~ /^[0-9]/) 
+{
+    gsub("(时|分)", ":");
+    gsub("秒", "");
+    print $1, $3, $5, $6, $8
+}
+}' > sar.cpu.log
+
+gnuplot sar.cpu.plt
+rm sar.cpu.log
+```
