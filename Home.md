@@ -30,14 +30,16 @@
 
 
 
+***
+
 # Day 2
 
 ## 上午 
 
-* *  图形界面开发：
+* *  **图形界面开发：**
 * X11/Wayland
 * Qt/Gtk/C#介绍
-* *  QtCreator安装使用
+* *  **QtCreator安装使用**
 *  Makefile/vim的介绍 
 *  常见的QML/QWidget组件
 *  Qt的signal与slot的使用
@@ -52,6 +54,9 @@
 * 部署与运行，包括LD_LIBRARY_PATH，设置启动脚本，通过dbus重启与关闭系统
 * 手工编写pro文件与命令行编译
 * 使用gdb调试
+
+
+***
 
 # Day 3
 
