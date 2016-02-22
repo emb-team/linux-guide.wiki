@@ -36,10 +36,10 @@
 
 ## 上午 
 
-* *  **图形界面开发：**
+  **图形界面开发：**
 * X11/Wayland
 * Qt/Gtk/C#介绍
-* *  **QtCreator安装使用**
+  **QtCreator安装使用**
 *  Makefile/vim的介绍 
 *  常见的QML/QWidget组件
 *  Qt的signal与slot的使用
