@@ -9,11 +9,16 @@
 
 ## 下午
 
-* 基础操作，特别是权限管理、软件管理与常见的命令，包括ssh/scp
+* 基础操作，特别是权限管理、软件管理与常见的命令，包括：
+
+*
 *   **[ssh](/emb-team/linux-guide/1.3.1-ssh)**
 *   **[scp](/emb-team/linux-guide/1.3.2-scp)**
+*
 
 * 性能统计与跟踪的常见命令：
+
+*
 *   **[htop](/emb-team/linux-guide/1.4.1-htop)**
 *   **[top](/emb-team/linux-guide/1.4.2-top)**
 *   **[iotop](/emb-team/linux-guide/1.4.3-iotop)**
@@ -22,6 +27,7 @@
 *   **[mpstat](/emb-team/linux-guide/1.4.6-mpstat)**
 *   **[iostat](/emb-team/linux-guide/1.4.7-iostat)**
 *   **[sar](/emb-team/linux-guide/1.4.8-sar)**
+*
 
 
 # Day 2
