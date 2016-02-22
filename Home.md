@@ -39,11 +39,11 @@
 **图形界面开发：**
 
 * **[2.1.1 X11/Wayland](/linux-team/linux-guide/wiki/2.1.1-X11-Wayland)**
-* Qt/Gtk/C#介绍
+* [2.1.2 Qt/Gtk/C#介绍](/linux-team/linux-guide/wiki/2.1.2-Qt-Gtk-C#)
 
 **QtCreator安装使用**
 
-*  Makefile/vim的介绍 
+*  [Makefile/vim的介绍]
 *  常见的QML/QWidget组件
 *  Qt的signal与slot的使用
 *  在QtCreator里编译与链接动态库
