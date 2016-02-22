@@ -20,13 +20,13 @@
 
 
 *   **[1.4.1 htop](/emb-team/linux-guide/wiki/1.4.1-htop)**
-*   **[top](/emb-team/linux-guide/1.4.2-top)**
-*   **[iotop](/emb-team/linux-guide/1.4.3-iotop)**
-*   **[iftop](/emb-team/linux-guide/1.4.4-iftop)**
-*   **[vmstat](/emb-team/linux-guide/1.4.5-vmstat)**
-*   **[mpstat](/emb-team/linux-guide/1.4.6-mpstat)**
-*   **[iostat](/emb-team/linux-guide/1.4.7-iostat)**
-*   **[sar](/emb-team/linux-guide/1.4.8-sar)**
+*   **[1.4.2 top](/emb-team/linux-guide/1.4.2-top)**
+*   **[1.4.3 iotop](/emb-team/linux-guide/1.4.3-iotop)**
+*   **[1.4.4 iftop](/emb-team/linux-guide/1.4.4-iftop)**
+*   **[1.4.5 vmstat](/emb-team/linux-guide/1.4.5-vmstat)**
+*   **[1.4.6 mpstat](/emb-team/linux-guide/1.4.6-mpstat)**
+*   **[1.4.7 iostat](/emb-team/linux-guide/1.4.7-iostat)**
+*   **[1.4.8 sar](/emb-team/linux-guide/1.4.8-sar)**
 
 
 
