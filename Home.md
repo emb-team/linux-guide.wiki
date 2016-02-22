@@ -19,7 +19,7 @@
 * 性能统计与跟踪的常见命令：
 
 
-*   **[htop](/emb-team/linux-guide/wiki/1.4.1-htop)**
+*   **[1.4.1 htop](/emb-team/linux-guide/wiki/1.4.1-htop)**
 *   **[top](/emb-team/linux-guide/1.4.2-top)**
 *   **[iotop](/emb-team/linux-guide/1.4.3-iotop)**
 *   **[iftop](/emb-team/linux-guide/1.4.4-iftop)**
