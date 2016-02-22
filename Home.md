@@ -12,21 +12,21 @@
 * 基础操作，特别是权限管理、软件管理与常见的命令，包括：
 
 
-*   **[1.3.1 ssh](/emb-team/linux-guide/1.3.1-ssh)**
-*   **[1.3.2 scp](/emb-team/linux-guide/1.3.2-scp)**
+*   **[1.3.1 ssh](/linux-team/linux-guide/1.3.1-ssh)**
+*   **[1.3.2 scp](/linux-team/linux-guide/1.3.2-scp)**
 
 
 * 性能统计与跟踪的常见命令：
 
 
-*   **[1.4.1 htop](/emb-team/linux-guide/wiki/1.4.1-htop)**
-*   **[1.4.2 top](/emb-team/linux-guide/1.4.2-top)**
-*   **[1.4.3 iotop](/emb-team/linux-guide/1.4.3-iotop)**
-*   **[1.4.4 iftop](/emb-team/linux-guide/1.4.4-iftop)**
-*   **[1.4.5 vmstat](/emb-team/linux-guide/1.4.5-vmstat)**
-*   **[1.4.6 mpstat](/emb-team/linux-guide/1.4.6-mpstat)**
-*   **[1.4.7 iostat](/emb-team/linux-guide/1.4.7-iostat)**
-*   **[1.4.8 sar](/emb-team/linux-guide/1.4.8-sar)**
+*   **[1.4.1 htop](/linux-team/linux-guide/wiki/1.4.1-htop)**
+*   **[1.4.2 top](/linux-team/linux-guide/1.4.2-top)**
+*   **[1.4.3 iotop](/linux-team/linux-guide/1.4.3-iotop)**
+*   **[1.4.4 iftop](/linux-team/linux-guide/1.4.4-iftop)**
+*   **[1.4.5 vmstat](/linux-team/linux-guide/1.4.5-vmstat)**
+*   **[1.4.6 mpstat](/linux-team/linux-guide/1.4.6-mpstat)**
+*   **[1.4.7 iostat](/linux-team/linux-guide/1.4.7-iostat)**
+*   **[1.4.8 sar](/linux-team/linux-guide/1.4.8-sar)**
 
 
 
