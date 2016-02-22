@@ -39,7 +39,7 @@
 **图形界面开发：**
 
 * **[2.1.1 X11/Wayland](/linux-team/linux-guide/wiki/2.1.1-X11-Wayland)**
-* [2.1.2 Qt/Gtk/C#介绍](/linux-team/linux-guide/wiki/QT-GTK-C%23)
+* **[2.1.2 Qt/Gtk/C#介绍](/linux-team/linux-guide/wiki/QT-GTK-C%23)**
 
 **QtCreator安装使用**
 
